@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+*.egg-info/
+.egg/
+
+# Node
+node_modules/
+
+# Build outputs
+backend/frontend_dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+backend/data/*.db
+
+# Uploads / temp
+backend/uploads/*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# EXE build output
+backend/dist/
+backend/build/
+*.spec
